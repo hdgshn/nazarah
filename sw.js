@@ -4,8 +4,8 @@ const ASSETS = [
   './', 'index.html', 'styles.css', 'app.js', 'ui.js', 'input.js',
   'manifest.webmanifest', 'three.module.js',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png',
-  'photo1.jpg', 'photo2.jpg', 'photo3.jpg',
-  'photo4.jpg', 'photo5.jpg', 'photo6.jpg'
+  'shot1.jpg', 'shot2.jpg', 'shot3.jpg',
+  'shot4.jpg', 'shot5.jpg', 'shot6.jpg'
 ];
 
 self.addEventListener('install', e => {

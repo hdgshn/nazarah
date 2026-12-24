@@ -32,11 +32,11 @@
   }
   function defaultWindows() {
     return {
-      youtube: { open: true,  pos: { x: -0.58, y: 0.24, z: -3.05 }, w: 2.05, z: 1 },
-      clock:   { open: true,  pos: { x:  1.02, y: 0.58, z: -2.70 }, w: 1.00, z: 2 },
-      notes:   { open: true,  pos: { x:  1.05, y: -0.36, z: -2.80 }, w: 1.40, z: 3 },
-      photos:  { open: false, pos: { x: -0.92, y: -0.48, z: -2.60 }, w: 1.45, z: 4 },
-      music:   { open: false, pos: { x:  0.14, y: 0.88, z: -3.20 }, w: 1.45, z: 5 },
+      youtube: { open: true,  pos: { x: -0.62, y: 0.26, z: -3.10 }, w: 2.00, z: 1 },
+      clock:   { open: true,  pos: { x:  0.92, y: 0.60, z: -2.75 }, w: 0.95, z: 2 },
+      notes:   { open: true,  pos: { x:  0.80, y: -0.34, z: -2.80 }, w: 1.35, z: 3 },
+      photos:  { open: false, pos: { x: -0.60, y: -0.46, z: -2.60 }, w: 1.45, z: 4 },
+      music:   { open: false, pos: { x:  0.05, y: 0.72, z: -3.30 }, w: 1.40, z: 5 },
       settings:{ open: false, pos: { x:  0.00, y: 0.00, z: -1.85 }, w: 1.30, z: 9 }
     };
   }

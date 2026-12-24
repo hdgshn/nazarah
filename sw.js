@@ -2,15 +2,7 @@
 const CACHE = 'nazarah-v1';
 const ASSETS = [
   './', 'index.html', 'styles.css', 'app.js', 'ui.js', 'input.js',
-  'manifest.webmanifest',
-  'three.min.js',
-  'hands.js',
-  'hands_solution_packed_assets_loader.js',
-  'hands_solution_packed_assets.data',
-  'hands_solution_simd_wasm_bin.js',
-  'hands_solution_simd_wasm_bin.wasm',
-  'hands_solution_wasm_bin.js',
-  'hands_solution_wasm_bin.wasm',
+  'manifest.webmanifest', 'three.module.js',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png',
   'photo1.jpg', 'photo2.jpg', 'photo3.jpg',
   'photo4.jpg', 'photo5.jpg', 'photo6.jpg'

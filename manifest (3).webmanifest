@@ -1,0 +1,20 @@
+{
+  "name": "نظارة — عالم ثلاثي الأبعاد",
+  "short_name": "نظارة",
+  "description": "عالم ثلاثي الأبعاد بشاشة مزدوجة جوه موبايلك: عوالم، نوافذ عايمة، يوتيوب، باص ثرو، وتحكم بالإيد. من صنع الباشمهندس فادي مرزق.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#05050a",
+  "theme_color": "#07070c",
+  "categories": ["entertainment", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

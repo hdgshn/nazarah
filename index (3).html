@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نظارة — عالم ثلاثي الأبعاد</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#07070c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<video id="cam" playsinline muted autoplay></video>
+<canvas id="gl"></canvas>
+<div id="dim"></div>
+
+<div id="stage">
+  <div class="eye" id="eyeL">
+    <div class="winlayer" id="winL"></div>
+    <div class="docklayer" id="dockL"></div>
+    <div class="reticle" id="retL"><span class="ring"></span><span class="dot"></span></div>
+  </div>
+  <div class="eye" id="eyeR">
+    <div class="winlayer" id="winR"></div>
+    <div class="docklayer" id="dockR"></div>
+    <div class="reticle" id="retR"><span class="ring"></span><span class="dot"></span></div>
+  </div>
+  <div id="split"></div>
+</div>
+
+<div id="hud">
+  <button id="btnMenu" class="pill">القائمة</button>
+  <button id="btnTheaterExit" class="pill hidden">خروج من السينما</button>
+  <button id="btnRecenter" class="pill">توسيط</button>
+  <button id="btnFull" class="pill">شاشة كاملة</button>
+</div>
+
+<div id="boot">
+  <div class="bootcard">
+    <div class="logo">◉</div>
+    <h1>نظارة</h1>
+    <p class="sub">عالم ثلاثي الأبعاد جوه موبايلك — شغّله وحطّه في علبة الـ VR</p>
+    <div class="bootrow">
+      <button id="btnStart" class="primary">ابدأ</button>
+      <button id="btnBootSettings" class="ghost">إعدادات</button>
+    </div>
+    <p class="hint" id="bootHint">لو أول مرة على أندرويد، هيطلب منك إذن الحركة والكاميرا — اقبلهم.</p>
+    <p class="credit">من صنع الباشمهندس فادي مرزق</p>
+  </div>
+</div>
+
+<div id="fade"></div>
+<div id="toast"></div>
+
+<script src="three.min.js"></script>
+<script src="hands.js"></script>
+<script src="app.js"></script>
+<script src="ui.js"></script>
+<script src="input.js"></script>
+</body>
+</html>

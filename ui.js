@@ -31,6 +31,7 @@
     gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.6v2.9M12 18.5v2.9M2.6 12h2.9M18.5 12h2.9M5.3 5.3l2 2M16.7 16.7l2 2M18.7 5.3l-2 2M7.3 16.7l-2 2"/>',
     close: '<path d="M6 6l12 12M18 6L6 18"/>',
     expand: '<path d="M4 9.5V4h5.5M20 14.5V20h-5.5M20 9.5V4h-5.5M4 14.5V20h5.5"/>',
+    collapse: '<path d="M9.5 4v5.5H4M14.5 20v-5.5H20M14.5 4v5.5H20M9.5 20v-5.5H4"/>',
     play: '<path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/>',
     pause: '<path d="M9.5 5v14M14.5 5v14" stroke-width="2.6"/>',
     prev: '<path d="M19 5.5v13L8.5 12z" fill="currentColor" stroke="none"/><path d="M5 5v14"/>',
@@ -100,9 +101,11 @@
   function bodyPhotos() {
     const w = h('div');
     const grid = h('div', 'photogrid');
-    for (let i = 1; i <= 6; i++) {
+    const PHOTOS = ['shot1.jpg', 'shot3.jpg', 'shot4.jpg', 'shot2.jpg', 'shot5.jpg', 'shot6.jpg'];
+    for (let i = 0; i < PHOTOS.length; i++) {
       const img = document.createElement('img');
-      img.src = 'photo' + i + '.jpg';
+      img.src = PHOTOS[i];
+      img.onerror = () => { img.style.visibility = 'hidden'; };
       img.alt = 'صورة ' + i;
       img.loading = 'lazy';
       img.onclick = () => UI.photoZoom(img.src);
@@ -296,7 +299,8 @@
         const e = UI.els[wid] && UI.els[wid][sd];
         if (!e) return;
         const b = e.querySelector('[data-act="theater"]');
-        if (b) b.innerHTML = svg(UI.theaterId === wid ? 'close' : 'expand', 15);
+        if (b) b.innerHTML = svg(UI.theaterId === wid ? 'collapse' : 'expand', 15);
+        if (b) b.title = UI.theaterId === wid ? 'رجوع للعالم' : 'سينما';
       });
     });
     if (id) { UI.bringFront(id); document.getElementById('btnTheaterExit').classList.remove('hidden'); }
